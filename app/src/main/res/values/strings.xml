@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Bundle</string>
+    <string name="nombre">Nombre Completo:</string>
+    <string name="contra">"Contraseña: "</string>
+    <string name="button">Entrar</string>
+    <string name="envio">Enviar</string>
+    <string name="nombres">Nombre:</string>
+    <string name="intent">Enviar con Intent</string>
+    <string name="enviars">Enviar con Bundle</string>
+</resources>
